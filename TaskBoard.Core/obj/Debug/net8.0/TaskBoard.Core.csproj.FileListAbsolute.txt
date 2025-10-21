@@ -1,0 +1,11 @@
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\bin\Debug\net8.0\TaskBoard.Core.deps.json
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\bin\Debug\net8.0\TaskBoard.Core.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\bin\Debug\net8.0\TaskBoard.Core.pdb
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.AssemblyInfoInputs.cache
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.AssemblyInfo.cs
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.csproj.CoreCompileInputs.cache
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\refint\TaskBoard.Core.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\TaskBoard.Core.pdb
+C:\BY\Learning\TaskBoardJira\TaskBoard.Core\obj\Debug\net8.0\ref\TaskBoard.Core.dll

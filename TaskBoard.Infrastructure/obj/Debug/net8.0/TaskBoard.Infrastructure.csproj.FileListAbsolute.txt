@@ -1,0 +1,15 @@
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\bin\Debug\net8.0\TaskBoard.Infrastructure.deps.json
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\bin\Debug\net8.0\TaskBoard.Infrastructure.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\bin\Debug\net8.0\TaskBoard.Infrastructure.pdb
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\bin\Debug\net8.0\TaskBoard.Core.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\bin\Debug\net8.0\TaskBoard.Core.pdb
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.csproj.AssemblyReference.cache
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.AssemblyInfoInputs.cache
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.AssemblyInfo.cs
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.csproj.CoreCompileInputs.cache
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoar.E8011208.Up2Date
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\refint\TaskBoard.Infrastructure.dll
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\TaskBoard.Infrastructure.pdb
+C:\BY\Learning\TaskBoardJira\TaskBoard.Infrastructure\obj\Debug\net8.0\ref\TaskBoard.Infrastructure.dll
